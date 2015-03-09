@@ -1,0 +1,9 @@
+Die $49,95 (ca. € 32) Gerat ist auf Verkauf von New York-based retailer Hammacher entwickelt zu haben Schlemmer und versandt werden konnen international gegen einen Aufpreis von $11,95 (ca. €7,80 ).  Sowie ein flackerndes Licht, den kleinen LED Display simuliert Szene andert, wird schwacher und die Farben in der gleichen Weise einen herkommlichen TV (Bild im Bild) wurde.
+<p></p>
+Der Eindringling Abschreckende <a href="http://corliss-home-security.blogspot.sg/2015/03/eindringling-abschreckende-tv-imitieren.html">TV</a> Mimik Licht (siehe Bild) ist auf Verkauf von New York-based Schlemmer Hammacher entwickelt zu haben. Es hat einen kleinen LED-Anzeige erstellen, auf der eine TV-Leuchten und Sensoren automatisch schalten Sie es auf in der Dammerung
+<p></p>
+Die $49,95 (ca. € 32) vortauschen kann das Licht geplant werden, so dass sie sich nach zwei, vier oder sechs Stunden von Gebrauch, oder Benutzer konnen manuelles Einschalten und es wird kontinuierlich ausgefuhrt, bis das Gerat ausgeschaltet. Das Licht wird der Effekt illustriert <a href="http://www.corlisssecurity.com/">Sicherheit</a>
+<p></p>
+Dieses Gerat simuliert die flackerndes Licht von einem TV-Gerat auf den Einbrecher davon abhalten, die Dimensionierung von potentiellen Heime fur Diebstahl, sagte Schlemmer Hammacher entwickelt zu haben. Die integrierten Mikrochip simuliert die Szene andert, Uberblendungen, schwillt an und die Farbe wechselt von einem Fernseher als von aussen wahrgenommen wird mit Hilfe eines leuchtstarkes multi-color LED-Display diffuse mit einer milchig-Objektiv.
+<p></p>
+Es kann verwendet werden in jedem Raum des Hauses, dass man lieber und es muss nicht darauf hingewiesen werden zu einem Vorhang. Es kann eingestellt werden auf einem Regal oder an der Wand mit der mitgelieferten Bohrung zum Aufhangen oder die integrierte Montage Band.
